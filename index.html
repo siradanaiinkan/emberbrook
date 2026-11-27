@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ธารอัคคี · Emberbrook</title>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ธารอัคคี · Taraandukki</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#101223;color:#f9eed5;font:16px system-ui,sans-serif}main{width:min(1100px,96%);margin:26px auto}header,footer,.hud{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h1{margin:0;font-size:clamp(26px,5vw,42px)}.sub{color:#ffc879;font:bold 13px monospace;letter-spacing:.22em}.hud{margin-top:18px;background:#1d213b;padding:10px 15px;border:2px solid #353a5d}.hud b{color:#ffe090}.stage{position:relative;border:2px solid #47436b;border-top:0;background:#202045;overflow:hidden}canvas{width:100%;display:block;image-rendering:pixelated}.overlay{position:absolute;inset:0;display:grid;place-content:center;text-align:center;background:#14152bc8;padding:12px}.overlay[hidden]{display:none}.overlay h2{margin:0;font-size:clamp(22px,5vw,53px);line-height:1.12}.overlay p{margin:10px 0 18px}button{font:inherit;font-weight:750;cursor:pointer;border:2px solid #52587b;background:#282c48;color:inherit;padding:7px 12px}button.primary{background:#ffd179;color:#211b32;border-color:#ffe8a2;box-shadow:0 4px #9c5c50;justify-self:center}button:focus-visible{outline:3px solid white;outline-offset:3px}footer{margin:12px 0}.group{display:flex;align-items:center;gap:7px}kbd{border:1px solid #57577a;background:#262944;border-radius:3px;padding:2px 6px}small{color:#d1c7e3}.touch{display:none;gap:8px;justify-content:space-between;flex-wrap:wrap}.touch button{touch-action:none;min-width:43px}@media(pointer:coarse){.touch{display:flex;margin-top:10px}}@media(max-width:560px){main{margin:10px auto}.overlay p{font-size:13px;margin:5px 0 8px}}
+*{box-sizing:border-box}body{margin:0;background:#101223;color:#f9eed5;font:16px system-ui,sans-serif}main{width:min(1100px,96%);margin:26px auto}header,footer,.hud{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h1{margin:0;font-size:clamp(26px,5vw,42px)}.sub{color:#ffc879;font:bold 13px monospace;letter-spacing:.22em}.hud{margin-top:18px;background:#1d213b;padding:10px 15px;border:2px solid #353a5d}.hud b{color:#ffe090}.stage{position:relative;border:2px solid #47436b;border-top:0;background:#202045;overflow:hidden}canvas{width:100%;display:block;image-rendering:auto;aspect-ratio:16/9}.overlay{position:absolute;inset:0;display:grid;place-content:center;text-align:center;background:#14152bc8;padding:12px}.overlay[hidden]{display:none}.overlay h2{margin:0;font-size:clamp(22px,5vw,53px);line-height:1.12}.overlay p{margin:10px 0 18px}button{font:inherit;font-weight:750;cursor:pointer;border:2px solid #52587b;background:#282c48;color:inherit;padding:7px 12px}button.primary{background:#ffd179;color:#211b32;border-color:#ffe8a2;box-shadow:0 4px #9c5c50;justify-self:center}button:focus-visible{outline:3px solid white;outline-offset:3px}footer{margin:12px 0}.group{display:flex;align-items:center;gap:7px}kbd{border:1px solid #57577a;background:#262944;border-radius:3px;padding:2px 6px}small{color:#d1c7e3}.touch{display:none;gap:8px;justify-content:space-between;flex-wrap:wrap}.touch button{touch-action:none;min-width:43px}@media(pointer:coarse){.touch{display:flex;margin-top:10px}}@media(max-width:560px){main{margin:10px auto}.overlay p{font-size:13px;margin:5px 0 8px}}
 .touch{grid-template-columns:1fr 1fr;gap:10px}.touch .pad{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;background:#1d213b;border:1px solid #454969;padding:8px;min-width:0}.touch b{grid-column:1/-1}.touch button{min-height:56px;min-width:0;padding:4px;font-size:23px;color:inherit;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}.touch button.active{background:#55597c;transform:translateY(2px)}.tip{display:none;color:#efe2cb;margin:8px 0 0}
 @media(any-pointer:coarse){
  body{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
@@ -62,8 +62,8 @@ html.touch-device,html.touch-device body{margin:0;padding:0;overflow:hidden}
 .in-match header summary{cursor:pointer;background:#1e2039de;color:white;padding:7px 12px;border-radius:5px;list-style:none;font-size:14px}
 .in-match header summary::-webkit-details-marker{display:none}
 .in-match header details div{position:absolute;right:0;top:100%;display:grid;gap:5px;padding:6px;background:#1b1d33;min-width:122px}
-.in-match header details button{white-space:nowrap;min-height:40px}</style></head><body><div id="game-screen"><section id="lobby"><article><div class="sub">EMBERBROOK</div><h2>Emberbrook · ธารอัคคี</h2><p id="notice" aria-live="polite">ส่งลิงก์ให้เพื่อน ช่วยกันเก็บผลึก เปิดสวิตช์ แล้วเข้าประตูสีของตัวเอง</p><button class="primary" id="create">สร้างห้อง</button><div id="share" hidden><input id="invite" readonly aria-label="ลิงก์เชิญ"><button id="copy">คัดลอกลิงก์</button></div><p><button data-seat="0"></button> <button data-seat="1"></button></p><button id="start" disabled>Start · เริ่มผจญภัย</button> <button id="retry" hidden>ลองใหม่</button></article></section><main>
-<header><div><div class="sub">EMBERBROOK</div><h1>ธารอัคคี</h1></div><details id="game-menu"><summary>☰ เมนู</summary><div><button id="pause">พัก</button> <button id="leave">ออกจากเกม</button> <button id="restart">เริ่มด่านใหม่</button></div></details></header>
+.in-match header details button{white-space:nowrap;min-height:40px}#lobby{background:radial-gradient(ellipse at top,#385b53,#12282d 72%)}#lobby article{border:1px solid #ad9c73;border-radius:22px;background:#203939;box-shadow:0 18px 70px #06171988}button{border-radius:9px}#lobby .sub{color:#f4cf89;letter-spacing:.3em}</style></head><body><div id="game-screen"><section id="lobby"><article><div class="sub">TARAANDUKKI</div><h2>Taraandukki · ธารอัคคี</h2><p id="notice" aria-live="polite">ส่งลิงก์ให้เพื่อน ช่วยกันเก็บผลึก เปิดสวิตช์ แล้วเข้าประตูสีของตัวเอง</p><button class="primary" id="create">สร้างห้อง</button><div id="share" hidden><input id="invite" readonly aria-label="ลิงก์เชิญ"><button id="copy">คัดลอกลิงก์</button></div><p><button data-seat="0"></button> <button data-seat="1"></button></p><button id="start" disabled>Start · เริ่มผจญภัย</button> <button id="retry" hidden>ลองใหม่</button></article></section><main>
+<header><div><div class="sub">TARAANDUKKI</div><h1>ธารอัคคี</h1></div><details id="game-menu"><summary>☰ เมนู</summary><div><button id="pause">พัก</button> <button id="leave">ออกจากเกม</button> <button id="restart">เริ่มด่านใหม่</button></div></details></header>
 <div class="hud"><b id="level"></b><span id="gems"></span><span id="status" aria-live="polite"></span><div class="race-score"><strong class="ember" id="fireScore"></strong><strong class="water" id="waterScore"></strong></div></div>
 <div class="stage" tabindex="-1"><canvas width="640" height="360" aria-label="สนามเกมธารอัคคี"></canvas><div class="overlay" id="overlay"><h2 id="title">เปิดประตูคู่ธาตุ</h2><p id="message">เปิดสวิตช์ เก็บผลึก แล้วพาทั้งคู่เข้าประตูสีตัวเอง</p><button id="action" class="primary">เริ่มเล่น</button></div></div>
 <p class="tip">แตะปุ่มค้างเพื่อเดิน แล้วแตะ ▲ พร้อมกันเพื่อกระโดด</p><div class="touch"><div class="pad ember"><b>ผู้เล่น 1 · ไฟ</b><button data-key="KeyA" aria-label="P1 ซ้าย">◀</button><button data-key="KeyD" aria-label="P1 ขวา">▶</button><button data-key="KeyW" aria-label="P1 กระโดด">กระโดด</button></div><div class="pad water"><b>ผู้เล่น 2 · น้ำ</b><button data-key="ArrowLeft" aria-label="P2 ซ้าย">◀</button><button data-key="ArrowRight" aria-label="P2 ขวา">▶</button><button data-key="ArrowUp" aria-label="P2 กระโดด">กระโดด</button></div></div>
@@ -247,64 +247,60 @@ function tick(){
   setMode(index===stages.length-1?'win':'clear');
  }
 }
-function box(x,y,w,h,color){ctx.fillStyle=color;ctx.fillRect(Math.round(x),Math.round(y),w,h);}
-function draw(){
- const s=stages[index], [top,horizon,mountains]=s.sky;
- box(0,0,640,360,top);
- box(0,150,640,210,horizon);
- for(let i=0;i<68;i++){const a=(i*137+17)%640,b=(i*71+13)%246;box(a,b,i%9?1:3,i%9?1:3,i%3?'#bfaec2':'#fff0bc');}
- box(500,34,43,44,'#e9a77b');box(493,43,57,26,'#e9a77b');box(504,29,34,54,'#e9a77b');box(500,61,43,5,'#cc8277');
- for(let i=0;i<12;i++){
-  const x=i*57-30,peak=197+(i*29)%61;
-  for(let k=0;k<9;k++)box(x-k*5,peak+k*8,14+k*10,360-peak-k*8,mountains);
- }
- for(let i=0;i<16;i++){const x=(i*93+24)%640,y=331+(i*17)%30;box(x,y,29,2,'#82618a');}
- for(const [x,y,w,h] of [...s.floor,...s.balcony]){
-  box(x,y,w,h,'#34314f');box(x,y,w,6,'#b580a0');box(x,y+6,w,5,'#654d75');
-  for(let dx=7;dx<w-5;dx+=13)box(x+dx,y+12+(dx*7)%Math.max(1,h-13),4,2,'#675070');
- }
- for(const [x,y,w,element] of s.hazards){
-  box(x,y,w,9,'#312743');
-  box(x,y,w,4,hazardColors[element]);
-  for(let i=2;i<w-2;i+=6)box(x+i,y+(Math.floor(frame/8)+i)%3,3,1,'#f7e4c8');
- }
- for(const sw of switches){
-  box(sw.x-10,sw.y-3,20,3,sw.on?'#e9efad':'#82728f');
-  box(sw.x-2,sw.y-13,4,10,colors[sw.element]);
-  box(sw.x+(sw.on?0:-7),sw.y-15,7,4,sw.on?'#e9efad':colors[sw.element]);
- }
- const [dx,dy]=s.exit;
- for(let i=0;i<2;i++){
-  const x=dx+i*36-12,open=ready(i);
-  box(x,dy-37,24,37,colors[i]);box(x+3,dy-33,18,33,open?'#fff0bb':'#352b49');box(x+4,dy-42,16,5,colors[i]);
- }
- for(const light of lights)if(!light.taken){
-  const y=light.y+Math.round(Math.sin(frame/18+light.x)*3),x=light.x;
-  box(x-7,y-3,14,6,'#a76a73');box(x-3,y-8,6,16,colors[light.element]);box(x-6,y-4,12,8,colors[light.element]);box(x-2,y-4,4,7,'#fff8ba');
- }
- for(const b of bursts){
-  if(b.death){
-   const t=(36-b.time)/36,r=3+30*t;
-   if(t<.4)box(b.x-5,b.y-5,10,10,'#fff5bb');
-   for(let i=0;i<14;i++){
-    const a=i*Math.PI/7,d=r*(i%2?.7:1),size=Math.ceil(5*(1-t));
-    box(b.x+Math.cos(a)*d,b.y+Math.sin(a)*d+9*t*t,size,size,[b.color,'#ffae62','#fff0ac'][i%3]);
-   }
-   continue;
-  }
-  ctx.strokeStyle=b.color;ctx.lineWidth=2;
-  ctx.strokeRect(b.x-b.radius,b.y-b.radius,b.radius*2,b.radius*2);
- }
- players.forEach((p,i)=>{
-  if(!p.lives||p.respawn||p.shield&&Math.floor(p.shield/5)%2)return;
-  const {x,y,color}=p;
-  if(p.cooldown>18)box(x+(p.face>0?16:-6),y+9,6,3,color);
-  box(x+2,y+4,12,17,color);box(x+4,y,8,4,color);box(x,y+7,16,8,color);box(x+2,y+19,4,3,color);box(x+10,y+19,4,3,color);
-  box(x+(p.face>0?6:3),y+6,7,5,'#2a2447');box(x+(p.face>0?10:4),y+7,2,2,'#fff0bd');
-  box(x+6,y+14,4,3,'#fff0bd');
-  ctx.fillStyle=color;ctx.font='bold 9px monospace';ctx.fillText('P'+(i+1),x+2,y-6);
- });
+function shape(path,color,outline){
+ const p=new Path2D(path);ctx.fillStyle=color;ctx.fill(p);
+ if(outline){ctx.strokeStyle=outline;ctx.lineWidth=1.4;ctx.stroke(p);}
 }
+function oval(x,y,rx,ry,color){
+ ctx.beginPath();ctx.ellipse(x,y,rx,ry,0,0,Math.PI*2);ctx.fillStyle=color;ctx.fill();
+}
+function gradient(y,h,a,b){const g=ctx.createLinearGradient(0,y,0,y+h);g.addColorStop(0,a);g.addColorStop(1,b);return g;}
+function spirit(p){
+ if(!p.lives||p.respawn||p.shield&&Math.floor(p.shield/5)%2)return;
+ const fire=p.element===0,c=fire?'#ff8039':'#45cdf2';
+ ctx.save();ctx.translate(p.x+8,p.y+22);
+ oval(0,0,8,2,'#16232488');
+ ctx.scale(p.face,1);
+ shape('M-5 -11 Q-9 -8 -8 -5 Q-7 -3 -5 -6 L-4 -3 Q-8 1 -3 0 L0 -3 Q4 1 6 0 L4 -7 Q9 -4 8 -8 L5 -12Z',c,'#203238');
+ shape(fire?'M-8 -13 Q-13 -21 -7 -28 Q-8 -21 -4 -22 Q-4 -29 1 -33 Q0 -26 5 -25 Q9 -23 8 -16 Q8 -8 0 -8 Q-5 -8 -8 -13Z':'M-8 -14 Q-12 -20 -6 -26 Q-1 -29 1 -33 Q4 -27 8 -22 Q12 -11 3 -9 Q-5 -7 -8 -14Z',gradient(-30,23,fire?'#ffe876':'#bbfbff',c),'#203238');
+ oval(-2,-16,2.1,3,'#fffbed');oval(4,-16,2.1,3,'#fffbed');oval(-1.4,-15.7,1,1.6,'#25303a');oval(4.7,-15.7,1,1.6,'#25303a');
+ shape('M-1 -12 Q2 -10 4 -12 Q2 -8 -1 -12Z','#533843');ctx.restore();
+}
+function draw(){
+ const canvas=ctx.canvas,r=canvas.getBoundingClientRect(),portrait=document.documentElement.classList.contains('touch-device')&&matchMedia('(orientation:portrait)').matches;
+ const ratio=Math.min(2,devicePixelRatio||1),w=Math.max(1,Math.round((portrait?r.height:r.width)*ratio)),h=Math.max(1,Math.round((portrait?r.width:r.height)*ratio));
+ if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;}
+ ctx.setTransform(w/640,0,0,h/360,0,0);
+ const s=stages[index],pal=[['#142c32','#64836a'],['#1b2941','#6589a2'],['#30263e','#a08373']][index];
+ ctx.fillStyle=gradient(0,360,...pal);ctx.fillRect(0,0,640,360);
+ for(let i=0;i<7;i++){
+  ctx.save();ctx.translate(i*108-25,0);
+  shape('M0 300V0H108V300H92V130Q92 80 54 62Q16 80 16 130V300Z','#142b3288');
+  shape('M0 8Q28 35 58 15T108 10V0H0Z','#173c36');
+  for(let j=0;j<4;j++){const x=j*24+5;shape('M'+x+' 0q15 35 -3 53q9 -24 -2 -51Z','#31564b');}
+  ctx.restore();
+ }
+ for(let i=0;i<32;i++)oval((i*73)%640,48+(i*37)%195+Math.sin(frame/50+i)*2,1.1,1.1,'#efe9a282');
+ for(const [x,y,pw,ph] of [...s.floor,...s.balcony]){
+  ctx.save();ctx.translate(x,y);const depth=Math.min(ph,24);
+  shape('M0 0H'+pw+'V'+(ph-4)+'Q'+(pw-3)+' '+ph+' '+(pw-7)+' '+ph+'H6Q0 '+ph+' 0 '+(ph-5)+'Z',gradient(0,ph,'#967f61','#3e4844'),'#2d3c39');
+  for(let k=13;k<pw;k+=29)shape('M'+k+' 4l-3 7 7 5 -2 6 4 -7 -6 -5 3 -6Z','#544f46');
+  shape('M0 0H'+pw+'V4Q'+pw/2+' 7 0 4Z','#c2b487');
+  if(ph>depth)shape('M0 5q7 8 14 3t20 -1q-8 7 -18 5T0 10Z','#68815b');
+  ctx.restore();
+ }
+ for(const [x,y,pw,e] of s.hazards){
+  const c=['#ff8143','#51d6ed','#a9df50'][e];ctx.fillStyle=gradient(y,9,c,'#455044');ctx.fillRect(x,y,pw,9);
+  for(let k=4;k<pw-2;k+=7)oval(x+k,y+2+Math.sin(frame/14+k),2,.8,'#fff4bd');
+ }
+ for(const sw of switches){const c=colors[sw.element];ctx.save();ctx.translate(sw.x,sw.y);shape('M-10 0L-7 -5H7L10 0Z','#564e41');ctx.strokeStyle=c;ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(0,-4);ctx.lineTo(sw.on?6:-6,-14);ctx.stroke();oval(sw.on?6:-6,-14,3,3,c);ctx.restore();}
+ const [dx,dy]=s.exit;
+ colors.forEach((c,i)=>{ctx.save();ctx.translate(dx+i*36,dy);shape('M-13 0V-26Q-13 -35 0 -43Q13 -35 13 -26V0Z','#aa9778','#4a463e');shape('M-9 0V-26Q-9 -33 0 -38Q9 -33 9 -26V0Z',ready(i)?gradient(-35,35,c,'#fff5b9'):'#343638',c);oval(0,-29,2,3,c);ctx.restore();});
+ for(const l of lights)if(!l.taken){ctx.save();ctx.translate(l.x,l.y+Math.sin(frame/18+l.x)*2);shape('M0 -8L6 -2L4 4L0 8L-5 3L-6 -2Z',colors[l.element],'#f8eccc');shape('M0 -7L1 -1L-4 1Z','#fff8da');ctx.restore();}
+ for(const b of bursts){const t=1-b.time/36;for(let i=0;i<12;i++){const a=i*Math.PI/6;oval(b.x+Math.cos(a)*t*29,b.y+Math.sin(a)*t*29,1+3*(1-t),1+3*(1-t),i%2?b.color:'#ffe89e');}}
+ players.forEach(spirit);
+}
+
 function loop(now){
  if(stepTime)acc+=Math.min(50,now-stepTime);
  stepTime=now;
@@ -432,6 +428,7 @@ setInterval(()=>{
 seats();if(roomId)connect();
 load();setMode('intro');requestAnimationFrame(loop);
 </script></body></html>
+
 
 
 
